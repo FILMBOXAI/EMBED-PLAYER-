@@ -52,12 +52,7 @@ window.addEventListener("DOMContentLoaded", function() {
         try {
             const decodedURL = atob(embed);
 
-            const iframe = document.createElement("iframe");
-            iframe.src = decodedURL;
-            iframe.setAttribute("sandbox", "allow-scripts allow-same-origin allow-forms allow-popups allow-presentation");
-            iframe.setAttribute("allow", "encrypted-media");
-            iframe.setAttribute("allowfullscreen", "");
-            iframe.frameBorder = "0";
+            
 
             container.appendChild(iframe);
 
